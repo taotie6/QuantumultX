@@ -258,6 +258,6 @@ event-interaction https://ddgksf2013.top/scripts/server-info-pure.js, tag=节点
 # MITM 配置
 # 【占位符】passphrase / p12 由 Quantumult X 生成证书后自动填写，请勿提交真实值
 [mitm]
-hostname = -testflight.apple.com, -*.fcbox.com, -*huami.com, -*amemv.com, -*snssdk.com, www.google.cn
+hostname = -testflight.apple.com, -*.fcbox.com, -*huami.com, -*amemv.com, -*snssdk.com, www.google.cn, api.youzhiyouxing.cn, api.youzhiyouxing.com
 ;passphrase = YOUR_CERTIFICATE_PASSWORD
 ;p12 = YOUR_P12_CERTIFICATE_CONTENT
